@@ -1,0 +1,55 @@
+{
+  "file": "D:\\saari raat - kk\\saari raat - kk draft1.wav",
+  "detailed_suggestions": {
+    "EQ": [
+      {
+        "band": "band_sub",
+        "gain_db": 8.3,
+        "reason": "Your band_sub energy (54.02) is lower than reference mean (92.01); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_low",
+        "gain_db": -6.8,
+        "reason": "Your band_low energy (43.41) is higher than reference mean (32.42); consider reducing to match reference tone."
+      },
+      {
+        "band": "band_lowmid",
+        "gain_db": -9.6,
+        "reason": "Your band_lowmid energy (23.65) is higher than reference mean (15.97); consider reducing to match reference tone."
+      },
+      {
+        "band": "band_highmid",
+        "gain_db": 4.2,
+        "reason": "Your band_highmid energy (3.64) is lower than reference mean (4.61); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_air",
+        "gain_db": 7.7,
+        "reason": "Your band_air energy (0.78) is lower than reference mean (1.27); consider boosting to match reference tone."
+      }
+    ],
+    "Compression": [
+      {
+        "track": "Overall",
+        "ratio": "3.0:1",
+        "attack_ms": 20,
+        "release_ms": 200,
+        "reason": "Your track crest factor (2.98) is lower than reference (3.88); track may be over-compressed. Reduce compression to match reference dynamics."
+      }
+    ],
+    "Stereo": [
+      {
+        "track": "Overall",
+        "advice": "Widen ~4.1%",
+        "reason": "Your stereo width (0.21) is narrower than reference mean (0.26); consider widening instruments/FX."
+      }
+    ],
+    "Master": [
+      {
+        "advice": "LUFS within reference range",
+        "target_lufs": -12.1,
+        "reason": "LUFS is close to reference (-11.3 vs -12.1)"
+      }
+    ]
+  }
+}

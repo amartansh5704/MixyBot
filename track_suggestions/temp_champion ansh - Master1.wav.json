@@ -1,0 +1,41 @@
+{
+  "file": "temp_champion ansh - Master1.wav",
+  "detailed_suggestions": {
+    "EQ": [
+      {
+        "band": "band_sub",
+        "gain_db": 5.4,
+        "reason": "Your band_sub energy (67.33) is lower than reference mean (92.01); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_low",
+        "gain_db": 7.0,
+        "reason": "Your band_low energy (21.03) is lower than reference mean (32.42); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_lowmid",
+        "gain_db": 4.6,
+        "reason": "Your band_lowmid energy (12.32) is lower than reference mean (15.97); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_highmid",
+        "gain_db": 6.2,
+        "reason": "Your band_highmid energy (3.17) is lower than reference mean (4.61); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_air",
+        "gain_db": 10.7,
+        "reason": "Your band_air energy (0.59) is lower than reference mean (1.27); consider boosting to match reference tone."
+      }
+    ],
+    "Compression": [],
+    "Stereo": [],
+    "Master": [
+      {
+        "advice": "Increase loudness using limiter",
+        "target_lufs": -12.1,
+        "reason": "Your track (-14.1 LUFS) is quieter than reference (-12.1 LUFS); raise loudness to match reference."
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "file": "temp_masle shows - kk (ft. tushar, numbi, addy) draft2.wav",
+  "detailed_suggestions": {
+    "EQ": [
+      {
+        "band": "band_sub",
+        "gain_db": 8.9,
+        "reason": "Your band_sub energy (51.29) is lower than reference mean (92.01); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_lowmid",
+        "gain_db": 2.6,
+        "reason": "Your band_lowmid energy (13.92) is lower than reference mean (15.97); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_highmid",
+        "gain_db": 5.1,
+        "reason": "Your band_highmid energy (3.43) is lower than reference mean (4.61); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_air",
+        "gain_db": 4.6,
+        "reason": "Your band_air energy (0.98) is lower than reference mean (1.27); consider boosting to match reference tone."
+      }
+    ],
+    "Compression": [],
+    "Stereo": [
+      {
+        "track": "Overall",
+        "advice": "Widen ~10.8%",
+        "reason": "Your stereo width (0.15) is narrower than reference mean (0.26); consider widening instruments/FX."
+      }
+    ],
+    "Master": [
+      {
+        "advice": "LUFS within reference range",
+        "target_lufs": -12.1,
+        "reason": "LUFS is close to reference (-12.1 vs -12.1)"
+      }
+    ]
+  }
+}

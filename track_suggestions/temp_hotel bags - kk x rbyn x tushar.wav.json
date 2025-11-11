@@ -1,0 +1,50 @@
+{
+  "file": "temp_hotel bags - kk x rbyn x tushar.wav",
+  "detailed_suggestions": {
+    "EQ": [
+      {
+        "band": "band_sub",
+        "gain_db": 10.0,
+        "reason": "Your band_sub energy (45.87) is lower than reference mean (92.01); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_lowmid",
+        "gain_db": -11.1,
+        "reason": "Your band_lowmid energy (24.82) is higher than reference mean (15.97); consider reducing to match reference tone."
+      },
+      {
+        "band": "band_highmid",
+        "gain_db": -5.5,
+        "reason": "Your band_highmid energy (5.88) is higher than reference mean (4.61); consider reducing to match reference tone."
+      },
+      {
+        "band": "band_air",
+        "gain_db": -19.4,
+        "reason": "Your band_air energy (2.50) is higher than reference mean (1.27); consider reducing to match reference tone."
+      }
+    ],
+    "Compression": [
+      {
+        "track": "Overall",
+        "ratio": "2.9:1",
+        "attack_ms": 20,
+        "release_ms": 200,
+        "reason": "Your track crest factor (3.14) is lower than reference (3.88); track may be over-compressed. Reduce compression to match reference dynamics."
+      }
+    ],
+    "Stereo": [
+      {
+        "track": "Overall",
+        "advice": "Widen ~6.2%",
+        "reason": "Your stereo width (0.19) is narrower than reference mean (0.26); consider widening instruments/FX."
+      }
+    ],
+    "Master": [
+      {
+        "advice": "Reduce limiter ceiling or bus compression",
+        "target_lufs": -12.1,
+        "reason": "Your track (-10.4 LUFS) is louder than reference (-12.1 LUFS); reduce to match reference."
+      }
+    ]
+  }
+}

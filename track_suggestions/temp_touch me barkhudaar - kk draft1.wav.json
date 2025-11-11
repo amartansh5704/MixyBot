@@ -1,0 +1,55 @@
+{
+  "file": "temp_touch me barkhudaar - kk draft1.wav",
+  "detailed_suggestions": {
+    "EQ": [
+      {
+        "band": "band_sub",
+        "gain_db": -9.2,
+        "reason": "Your band_sub energy (134.39) is higher than reference mean (92.01); consider reducing to match reference tone."
+      },
+      {
+        "band": "band_low",
+        "gain_db": -10.3,
+        "reason": "Your band_low energy (49.19) is higher than reference mean (32.42); consider reducing to match reference tone."
+      },
+      {
+        "band": "band_lowmid",
+        "gain_db": 4.9,
+        "reason": "Your band_lowmid energy (12.05) is lower than reference mean (15.97); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_highmid",
+        "gain_db": 9.9,
+        "reason": "Your band_highmid energy (2.33) is lower than reference mean (4.61); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_air",
+        "gain_db": 9.4,
+        "reason": "Your band_air energy (0.67) is lower than reference mean (1.27); consider boosting to match reference tone."
+      }
+    ],
+    "Compression": [
+      {
+        "track": "Overall",
+        "ratio": "3.0:1",
+        "attack_ms": 20,
+        "release_ms": 200,
+        "reason": "Your track crest factor (2.58) is lower than reference (3.88); track may be over-compressed. Reduce compression to match reference dynamics."
+      }
+    ],
+    "Stereo": [
+      {
+        "track": "Overall",
+        "advice": "Widen ~10.1%",
+        "reason": "Your stereo width (0.15) is narrower than reference mean (0.26); consider widening instruments/FX."
+      }
+    ],
+    "Master": [
+      {
+        "advice": "LUFS within reference range",
+        "target_lufs": -12.1,
+        "reason": "LUFS is close to reference (-11.1 vs -12.1)"
+      }
+    ]
+  }
+}

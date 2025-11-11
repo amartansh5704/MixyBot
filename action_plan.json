@@ -1,0 +1,53 @@
+{
+  "file": "D:\\saari raat - kk\\saari raat - kk draft1.wav",
+  "detailed_suggestions": {
+    "EQ": [
+      {
+        "band": "Low-Mid",
+        "freq": 300,
+        "gain_db": -3,
+        "Q": 1.2,
+        "reason": "Reduces muddiness, clears vocals and instruments."
+      },
+      {
+        "band": "High-Mid",
+        "freq": 5000,
+        "gain_db": 2.5,
+        "Q": 1.0,
+        "reason": "Adds vocal/instrument presence."
+      },
+      {
+        "band": "Air",
+        "freq": 12000,
+        "gain_db": 1.5,
+        "Q": 0.7,
+        "reason": "Adds sparkle and clarity."
+      }
+    ],
+    "Compression": [
+      {
+        "track": "Overall",
+        "ratio": "2:1-3:1",
+        "attack_ms": 20,
+        "release_ms": 200,
+        "reason": "Over-compressed; relax compression to restore dynamics."
+      },
+      {
+        "track": "Vocals",
+        "ratio": "3:1",
+        "attack_ms": 15,
+        "release_ms": 250,
+        "reason": "Maintain clarity while controlling peaks."
+      },
+      {
+        "track": "Drums",
+        "ratio": "4:1",
+        "attack_ms": 10,
+        "release_ms": 200,
+        "reason": "Add punch without squashing."
+      }
+    ],
+    "Stereo": [],
+    "Master": []
+  }
+}

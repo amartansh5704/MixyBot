@@ -1,0 +1,37 @@
+{
+  "file": "temp_hitler girl draft3.wav",
+  "detailed_suggestions": {
+    "EQ": [
+      {
+        "band": "band_sub",
+        "gain_db": 9.1,
+        "reason": "Your band_sub energy (49.97) is lower than reference mean (92.01); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_low",
+        "gain_db": 2.1,
+        "reason": "Your band_low energy (28.97) is lower than reference mean (32.42); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_lowmid",
+        "gain_db": -3.9,
+        "reason": "Your band_lowmid energy (19.07) is higher than reference mean (15.97); consider reducing to match reference tone."
+      }
+    ],
+    "Compression": [],
+    "Stereo": [
+      {
+        "track": "Overall",
+        "advice": "Widen ~8.1%",
+        "reason": "Your stereo width (0.17) is narrower than reference mean (0.26); consider widening instruments/FX."
+      }
+    ],
+    "Master": [
+      {
+        "advice": "LUFS within reference range",
+        "target_lufs": -12.1,
+        "reason": "LUFS is close to reference (-12.2 vs -12.1)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "file": "D:\\petrichor\\petrichor drraft1.wav",
+  "detailed_suggestions": {
+    "EQ": [],
+    "Compression": [
+      {
+        "track": "Overall",
+        "ratio": "1.5:1",
+        "attack_ms": 20,
+        "release_ms": 200,
+        "reason": "Over-compressed; restore dynamics"
+      },
+      {
+        "track": "Vocals",
+        "ratio": "3:1",
+        "attack_ms": 15,
+        "release_ms": 250,
+        "reason": "Maintain clarity"
+      },
+      {
+        "track": "Drums",
+        "ratio": "4:1",
+        "attack_ms": 10,
+        "release_ms": 200,
+        "reason": "Add punch"
+      }
+    ],
+    "Stereo": [],
+    "Master": [
+      {
+        "advice": "LUFS within reference range",
+        "target_lufs": -12.1,
+        "reason": "Mix LUFS (-13.3) close to reference"
+      }
+    ]
+  }
+}

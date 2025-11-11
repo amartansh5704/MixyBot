@@ -1,0 +1,55 @@
+{
+  "file": "C:\\Users\\KK\\AppData\\Local\\Temp\\tmp20uv3sv5.wav",
+  "detailed_suggestions": {
+    "EQ": [
+      {
+        "band": "band_sub",
+        "gain_db": 8.6,
+        "reason": "Your band_sub energy (52.41) is lower than reference mean (92.01); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_low",
+        "gain_db": 7.9,
+        "reason": "Your band_low energy (19.70) is lower than reference mean (32.42); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_lowmid",
+        "gain_db": 6.3,
+        "reason": "Your band_lowmid energy (10.94) is lower than reference mean (15.97); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_highmid",
+        "gain_db": 13.3,
+        "reason": "Your band_highmid energy (1.55) is lower than reference mean (4.61); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_air",
+        "gain_db": 15.2,
+        "reason": "Your band_air energy (0.30) is lower than reference mean (1.27); consider boosting to match reference tone."
+      }
+    ],
+    "Compression": [
+      {
+        "track": "Overall",
+        "ratio": "1.5:1",
+        "attack_ms": 20,
+        "release_ms": 200,
+        "reason": "Your track crest factor (4.79) is higher than reference (3.88); track may be too dynamic. Compress slightly to match reference."
+      }
+    ],
+    "Stereo": [
+      {
+        "track": "Overall",
+        "advice": "Reduce width slightly",
+        "reason": "Your stereo width (0.38) is wider than reference mean (0.26); consider narrowing some elements."
+      }
+    ],
+    "Master": [
+      {
+        "advice": "Increase loudness using limiter",
+        "target_lufs": -12.1,
+        "reason": "Your track (-16.5 LUFS) is quieter than reference (-12.1 LUFS); raise loudness to match reference."
+      }
+    ]
+  }
+}

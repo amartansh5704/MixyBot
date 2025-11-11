@@ -1,0 +1,37 @@
+{
+  "file": "temp_days - kk (final)).wav",
+  "detailed_suggestions": {
+    "EQ": [
+      {
+        "band": "band_lowmid",
+        "gain_db": 3.4,
+        "reason": "Your band_lowmid energy (13.27) is lower than reference mean (15.97); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_highmid",
+        "gain_db": 8.4,
+        "reason": "Your band_highmid energy (2.66) is lower than reference mean (4.61); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_air",
+        "gain_db": 9.8,
+        "reason": "Your band_air energy (0.65) is lower than reference mean (1.27); consider boosting to match reference tone."
+      }
+    ],
+    "Compression": [],
+    "Stereo": [
+      {
+        "track": "Overall",
+        "advice": "Widen ~18.6%",
+        "reason": "Your stereo width (0.07) is narrower than reference mean (0.26); consider widening instruments/FX."
+      }
+    ],
+    "Master": [
+      {
+        "advice": "LUFS within reference range",
+        "target_lufs": -12.1,
+        "reason": "LUFS is close to reference (-13.5 vs -12.1)"
+      }
+    ]
+  }
+}

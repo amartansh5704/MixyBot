@@ -1,0 +1,55 @@
+{
+  "file": "temp_kaandi chore Mix 3.1.wav",
+  "detailed_suggestions": {
+    "EQ": [
+      {
+        "band": "band_sub",
+        "gain_db": 9.4,
+        "reason": "Your band_sub energy (48.68) is lower than reference mean (92.01); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_low",
+        "gain_db": 9.5,
+        "reason": "Your band_low energy (16.97) is lower than reference mean (32.42); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_lowmid",
+        "gain_db": 5.0,
+        "reason": "Your band_lowmid energy (12.02) is lower than reference mean (15.97); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_highmid",
+        "gain_db": 7.8,
+        "reason": "Your band_highmid energy (2.82) is lower than reference mean (4.61); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_air",
+        "gain_db": 9.2,
+        "reason": "Your band_air energy (0.69) is lower than reference mean (1.27); consider boosting to match reference tone."
+      }
+    ],
+    "Compression": [
+      {
+        "track": "Overall",
+        "ratio": "1.5:1",
+        "attack_ms": 20,
+        "release_ms": 200,
+        "reason": "Your track crest factor (4.64) is higher than reference (3.88); track may be too dynamic. Compress slightly to match reference."
+      }
+    ],
+    "Stereo": [
+      {
+        "track": "Overall",
+        "advice": "Widen ~11.2%",
+        "reason": "Your stereo width (0.14) is narrower than reference mean (0.26); consider widening instruments/FX."
+      }
+    ],
+    "Master": [
+      {
+        "advice": "Increase loudness using limiter",
+        "target_lufs": -12.1,
+        "reason": "Your track (-15.4 LUFS) is quieter than reference (-12.1 LUFS); raise loudness to match reference."
+      }
+    ]
+  }
+}

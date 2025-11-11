@@ -1,0 +1,44 @@
+{
+  "file": "temp_sikho mode - dhruv k master3.wav",
+  "detailed_suggestions": {
+    "EQ": [
+      {
+        "band": "band_sub",
+        "gain_db": 8.4,
+        "reason": "Your band_sub energy (53.30) is lower than reference mean (92.01); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_lowmid",
+        "gain_db": 5.8,
+        "reason": "Your band_lowmid energy (11.31) is lower than reference mean (15.97); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_highmid",
+        "gain_db": 6.1,
+        "reason": "Your band_highmid energy (3.20) is lower than reference mean (4.61); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_air",
+        "gain_db": 7.1,
+        "reason": "Your band_air energy (0.82) is lower than reference mean (1.27); consider boosting to match reference tone."
+      }
+    ],
+    "Compression": [
+      {
+        "track": "Overall",
+        "ratio": "1.5:1",
+        "attack_ms": 20,
+        "release_ms": 200,
+        "reason": "Your track crest factor (4.83) is higher than reference (3.88); track may be too dynamic. Compress slightly to match reference."
+      }
+    ],
+    "Stereo": [],
+    "Master": [
+      {
+        "advice": "Increase loudness using limiter",
+        "target_lufs": -12.1,
+        "reason": "Your track (-15.1 LUFS) is quieter than reference (-12.1 LUFS); raise loudness to match reference."
+      }
+    ]
+  }
+}

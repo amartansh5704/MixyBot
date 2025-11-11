@@ -1,0 +1,47 @@
+{
+  "file": "temp_saare raaz - kk (ft. tushar, numbi) draft3.wav",
+  "detailed_suggestions": {
+    "EQ": [
+      {
+        "band": "band_sub",
+        "gain_db": 8.9,
+        "reason": "Your band_sub energy (51.01) is lower than reference mean (92.01); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_low",
+        "gain_db": -3.0,
+        "reason": "Your band_low energy (37.31) is higher than reference mean (32.42); consider reducing to match reference tone."
+      },
+      {
+        "band": "band_lowmid",
+        "gain_db": -2.1,
+        "reason": "Your band_lowmid energy (17.62) is higher than reference mean (15.97); consider reducing to match reference tone."
+      },
+      {
+        "band": "band_highmid",
+        "gain_db": 6.1,
+        "reason": "Your band_highmid energy (3.19) is lower than reference mean (4.61); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_air",
+        "gain_db": 5.2,
+        "reason": "Your band_air energy (0.94) is lower than reference mean (1.27); consider boosting to match reference tone."
+      }
+    ],
+    "Compression": [],
+    "Stereo": [
+      {
+        "track": "Overall",
+        "advice": "Widen ~15.6%",
+        "reason": "Your stereo width (0.10) is narrower than reference mean (0.26); consider widening instruments/FX."
+      }
+    ],
+    "Master": [
+      {
+        "advice": "Increase loudness using limiter",
+        "target_lufs": -12.1,
+        "reason": "Your track (-13.7 LUFS) is quieter than reference (-12.1 LUFS); raise loudness to match reference."
+      }
+    ]
+  }
+}

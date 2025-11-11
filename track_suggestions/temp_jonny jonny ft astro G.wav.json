@@ -1,0 +1,50 @@
+{
+  "file": "temp_jonny jonny ft astro G.wav",
+  "detailed_suggestions": {
+    "EQ": [
+      {
+        "band": "band_sub",
+        "gain_db": 12.4,
+        "reason": "Your band_sub energy (34.96) is lower than reference mean (92.01); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_lowmid",
+        "gain_db": 3.3,
+        "reason": "Your band_lowmid energy (13.33) is lower than reference mean (15.97); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_highmid",
+        "gain_db": 7.6,
+        "reason": "Your band_highmid energy (2.87) is lower than reference mean (4.61); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_air",
+        "gain_db": 8.9,
+        "reason": "Your band_air energy (0.70) is lower than reference mean (1.27); consider boosting to match reference tone."
+      }
+    ],
+    "Compression": [
+      {
+        "track": "Overall",
+        "ratio": "1.5:1",
+        "attack_ms": 20,
+        "release_ms": 200,
+        "reason": "Your track crest factor (4.66) is higher than reference (3.88); track may be too dynamic. Compress slightly to match reference."
+      }
+    ],
+    "Stereo": [
+      {
+        "track": "Overall",
+        "advice": "Widen ~7.3%",
+        "reason": "Your stereo width (0.18) is narrower than reference mean (0.26); consider widening instruments/FX."
+      }
+    ],
+    "Master": [
+      {
+        "advice": "Increase loudness using limiter",
+        "target_lufs": -12.1,
+        "reason": "Your track (-14.0 LUFS) is quieter than reference (-12.1 LUFS); raise loudness to match reference."
+      }
+    ]
+  }
+}

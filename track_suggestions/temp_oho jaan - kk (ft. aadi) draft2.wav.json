@@ -1,0 +1,42 @@
+{
+  "file": "temp_oho jaan - kk (ft. aadi) draft2.wav",
+  "detailed_suggestions": {
+    "EQ": [
+      {
+        "band": "band_sub",
+        "gain_db": 7.0,
+        "reason": "Your band_sub energy (59.71) is lower than reference mean (92.01); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_low",
+        "gain_db": -2.3,
+        "reason": "Your band_low energy (36.08) is higher than reference mean (32.42); consider reducing to match reference tone."
+      },
+      {
+        "band": "band_lowmid",
+        "gain_db": -3.1,
+        "reason": "Your band_lowmid energy (18.45) is higher than reference mean (15.97); consider reducing to match reference tone."
+      },
+      {
+        "band": "band_air",
+        "gain_db": 5.4,
+        "reason": "Your band_air energy (0.92) is lower than reference mean (1.27); consider boosting to match reference tone."
+      }
+    ],
+    "Compression": [],
+    "Stereo": [
+      {
+        "track": "Overall",
+        "advice": "Widen ~13.3%",
+        "reason": "Your stereo width (0.12) is narrower than reference mean (0.26); consider widening instruments/FX."
+      }
+    ],
+    "Master": [
+      {
+        "advice": "LUFS within reference range",
+        "target_lufs": -12.1,
+        "reason": "LUFS is close to reference (-13.1 vs -12.1)"
+      }
+    ]
+  }
+}

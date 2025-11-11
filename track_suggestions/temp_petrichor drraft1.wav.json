@@ -1,0 +1,49 @@
+{
+  "file": "temp_petrichor drraft1.wav",
+  "detailed_suggestions": {
+    "EQ": [
+      {
+        "band": "band_sub",
+        "gain_db": 14.2,
+        "reason": "Your band_sub energy (26.78) is lower than reference mean (92.01); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_low",
+        "gain_db": 4.9,
+        "reason": "Your band_low energy (24.45) is lower than reference mean (32.42); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_lowmid",
+        "gain_db": 6.1,
+        "reason": "Your band_lowmid energy (11.07) is lower than reference mean (15.97); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_highmid",
+        "gain_db": 7.0,
+        "reason": "Your band_highmid energy (2.99) is lower than reference mean (4.61); consider boosting to match reference tone."
+      },
+      {
+        "band": "band_air",
+        "gain_db": 10.3,
+        "reason": "Your band_air energy (0.62) is lower than reference mean (1.27); consider boosting to match reference tone."
+      }
+    ],
+    "Compression": [
+      {
+        "track": "Overall",
+        "ratio": "1.5:1",
+        "attack_ms": 20,
+        "release_ms": 200,
+        "reason": "Your track crest factor (5.28) is higher than reference (3.88); track may be too dynamic. Compress slightly to match reference."
+      }
+    ],
+    "Stereo": [],
+    "Master": [
+      {
+        "advice": "LUFS within reference range",
+        "target_lufs": -12.1,
+        "reason": "LUFS is close to reference (-13.3 vs -12.1)"
+      }
+    ]
+  }
+}
